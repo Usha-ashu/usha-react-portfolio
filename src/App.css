@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 280px;
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 12px 0;
+}
+
+.role {
+  color: #cbd5f5;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.content {
+  flex: 1;
+  padding: 40px;
+  background: #f8fafc;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+h1 {
+  color: #1e293b;
+}
